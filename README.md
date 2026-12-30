@@ -1,2 +1,41 @@
-# forgebit-releases
-🛡️ SentinelGuard v2.6.0 — Real-time network &amp; intrusion shield for Windows.  ✨ What's new in this release • Real-time monitoring of network connections, processes &amp; DNS activity • Intrusion detection with attack-method tagging (port scan, brute force, DNS tunneling, beaconing…) • Live breach alerts with session info, IP, and geo attribution • 
+# 🛡️ SentinelGuard
+
+**Real-time intrusion shield & network monitor for Windows 10/11.**
+Built by ForgeBit — part of Jay's App Depot → https://forgebit.app
+
+## ✨ Features
+- 🔍 Live monitoring: network connections, processes, DNS activity, open ports
+- 🚨 Intrusion detection with attack-method tagging (port scan, brute force, DNS tunneling, beaconing…)
+- 🌍 Alert details: IP, session info, and geo attribution
+- 🔐 SHA-256 verified builds — checksums below and in every release
+- 🪶 Lightweight: ~24 MB installers, portable build available, no telemetry
+
+## 📦 Download
+Grab the latest from the **Releases** page:
+- `SentinelGuard-Setup-2.6.0.exe` — full installer (recommended)
+- `SentinelGuard-Portable-2.6.0.exe` — run without installing
+
+## 🔐 Verify your download (30 seconds, do it!)
+Open PowerShell next to the downloaded file:
+```powershell
+Get-FileHash .\SentinelGuard-Setup-2.6.0.exe -Algorithm SHA256
+```
+Compare with the SHA-256 listed in the release notes. If it matches, the file is authentic.
+
+## 🖥️ Requirements
+- Windows 10/11 (64-bit)
+- ~200 MB free disk
+- .NET runtime (bundled in the installer)
+
+## 📋 Changelog
+See [CHANGELOG.md](./CHANGELOG.md)
+
+## ⚖️ License
+**Proprietary — © 2026 Jay — ForgeBit. All rights reserved.**
+SentinelGuard may be downloaded, installed and used on your own devices
+free of charge for personal or internal business use. You may not copy,
+modify, repackage, redistribute, sublicense, or sell any part of it
+without written permission.
+
+---
+🛡️ More free apps: https://forgebit.app
