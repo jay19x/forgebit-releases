@@ -1,6 +1,7 @@
 # 🛡️ SentinelGuard
 
 **Real-time intrusion shield & network monitor for Windows 10/11.**
+[![Version](https://img.shields.io/github/v/release/jay19x/forgebit-releases?label=version)](https://github.com/jay19x/forgebit-releases/releases) [![Downloads](https://img.shields.io/github/downloads/jay19x/forgebit-releases/total)](https://github.com/jay19x/forgebit-releases/releases) [![License](https://img.shields.io/badge/license-Proprietary-red)](./README.md#%EF%B8%8F-license)
 Built by ForgeBit — part of Jay's App Depot → https://forgebit.app
 
 ## ✨ Features
